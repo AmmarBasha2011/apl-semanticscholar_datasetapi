@@ -3,7 +3,7 @@
  "package": "semanticscholar_datasetapi",
  "version": "1.0.0",
  "title": "مكتبة semanticscholar_datasetapi للغة APL",
- "description": "مكتبة semanticscholar_datasetapi للغة APL. كلمات عربية للغة APL تلف حزمة semanticscholar_datasetapi.",
+ "description": "تنزيل مجموعات بيانات الأبحاث العلمية بأسماء عربية: الأوراق والاستشهادات.",
  "entry": "semanticscholar_datasetapi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
